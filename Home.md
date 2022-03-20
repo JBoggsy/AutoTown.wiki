@@ -10,7 +10,7 @@ Presently, this is for recording design decisions as well as active design issue
 * Shallow Water
 * Deep Water
 
-# Resource Types
-* Wood
-* Stone
-* Food
+# Resource Sources & Types
+* Trees -> Wood
+* Rocks -> Stone
+* Plants -> Food
